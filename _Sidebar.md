@@ -12,4 +12,4 @@
 
 [6. More Advanced Topics](More-Advanced-Topics)
 
-[7. Use Command Line to run test]
+[7. Use Command Line to run test](UICondcutor Command Line interface)
