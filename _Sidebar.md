@@ -11,3 +11,5 @@
 [5. Advanced Actions](Advanced-Actions)
 
 [6. More Advanced Topics](More-Advanced-Topics)
+
+[7. Use Command Line to run test]
